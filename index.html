@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sammy's MindChirps - Full Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+*{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: url('https://www.mindchirps.com/background/background15.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #333;
+}
+header {
+  background-color: #1a4d52;
+  color: rgb(113, 243, 243);
+  padding: 8px 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  padding-bottom: 0%;
+  
+}
+.logo{
+  font-family:'Satisfy', cursive;
+  font-size:25px;
+  color:#b9f2f5;
+  margin:0;
+}
+.container {
+  display: flex;
+  justify-content: center;   
+  margin: 20px auto;
+  max-width: 1050px;
+  gap: 30px;
+  padding: 20px 15px;
+  margin-right:15px ;
+}
+.main-content {
+  flex: 7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;       
+}
+.sidebar {
+  flex: 3;
+  display:flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.post-card {
+  background: url('https://www.mindchirps.com/background/background2.jpg');
+  margin-bottom: 25px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 750px;
+}
+
+.post-header {
+  background-color: #1a4d52;
+  color: rgb(170, 243, 243);
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.post-body {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.post-body img {
+  width: 120px;      
+  height: 160px;    
+  object-fit: cover; 
+  border: 1px solid #ccc;
+  background: #fff;
+}
+.post-text {
+  flex: 1;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.continue {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: small;
+  font-weight: bold;
+  color: #1c1d1f;
+  text-decoration: none;
+}
+.post-footer {
+  background-color: #d8d8d8;
+  padding: 8px 15px;
+  text-align: right;
+}
+.tag-btn {
+  background-color: #7a7a7a;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 2px;
+  text-decoration:none;
+}
+.widget {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  overflow: hidden;
+  width: 100%;
+}
+.widget-header {
+  background-color: #1a4d52;
+  color: white;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+.widget-tool{
+  padding: 15px;
+  font-size: 15px;
+  color: #141414f3;
+}
+.widget-body  {
+  padding:15px;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: rgb(108, 117, 125)
+}
+.widget-body p:hover{
+  text-decoration: underline;
+}
+.sub-cat {
+    list-style: none;
+    padding-left: 20px;
+    margin-top: 10px;
+    
+}
+.sub-cat li:hover{
+  text-decoration:underline;
+}
+.sub-cat li {
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: rgb(108, 117, 125)
+}
+.count {
+  background-color: #6c757d;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+  display: inline-block;
+}
+.widget-box{
+      padding: 15px;
+      font-size: 14px bold;
+      color: #2334b0;
+    }
+    .tags-list {
+    list-style:;
+    padding-left: 20px;
+    display: flex;
+    flex-wrap:wrap;        
+    gap: 20px;       
+    row-gap: initial;   
+}
+
+.tags-list li {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(25, 86, 136);
+    cursor: pointer;
+}
+
+.tags-list li:hover {
+    text-decoration: underline;
+}
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items:center;   
+  gap: 10px;
+  width: 100%;
+}
+.newsletter-input {
+  width: 100%;          
+  max-width: 260px;   
+  padding: 6px;
+  border: 1px solid #999;
+  border-radius: 3px;
+}
+.sub-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.pagination {
+  display: flex;
+  justify-content:right;
+  gap: 0px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+.pagination a {
+  padding: 8px 15px;
+  background: white;
+  border: 1px solid #ccc;
+  text-decoration: none;
+  color: #007bff;
+  border-radius: 4px;
+}
+.pagination a.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+footer {
+  background-color: #0a2e31;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+.social-icons i {
+  font-size: 24px;
+  margin: 0 15px;
+  color: white;
+  cursor: pointer;
+}
+.social-icons i:hover { 
+  transform: scale(1.3);
+}
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fde274;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  cursor: pointer;
+}
+@media (max-width: 450px){
+  .container{
+    flex-direction: column;
+  }
+  .main-content,
+  .sidebar{
+    width:100%;
+  }
+  .pagination{
+    justify-content: center;
+  }
+}
+@media (max-width: 450px){
+  header{
+    justify-content: center;
+    text-align: center;
+  }
+  .post-body{
+    flex-direction: column;
+    align-items: center;
+  }
+  .post-body img{
+    width: 100%;
+    max-width: 250px;
+  }
+  .post-text{
+    text-align: justify;
+  }
+  .newsletter-input{
+    max-width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="https://www.mindchirps.com/image/1598179803.PNG" alt="Logo" height="68" width="70">
+  <h1 class="logo">Sammy's MindChirps</h1>
+</header>
+<div class="container">
+    <div class="main-content">
+        <div class="post-card">
+            <div class="post-header" height="64">Book Review of Hooked by Nir Eyal</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/1750411174685527a6a1a04" alt="Post 1">
+                <div class="post-text">
+                   Why do we keep coming back to the same apps, even without a notification? Nir Eyal’s  offers a compelling framework for understanding the hidden psychology behind habit-forming products — and what it means for designers, marketers, and users alike....<br>
+                    <a href="#" class="continue">...[Continue Reading...]</b>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Book Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header" height="64">Book review of Think Faster Talk Smarter By Matt Abrahams</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/1729135090671081f2de1bb" alt="Post 2">
+                <div class="post-text">
+                  Think Faster Talk Smarter is a book written by Matt Abrahams, an expert in communication and a Stanford University professor, who teaches organizational behaviour. Communication is the lifeline of any relationship- be it personal or professional. Interestingly, while our educational system prepares us for communication in a formal setting - such as delivering a presentation, writing clear emails, rehearsed conversations etc., it doesn’t coach us for speaking in an informal setting...<br>
+                   <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Book Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header"height="64">Review of the movie Lover directed by Prabhuram Vyas</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/1713356440661fbe983c182" alt="Post 3">
+                <div class="post-text">
+                    Love is an emotion that has always intrigued me. It is loaded with lot of contrarian feelings- you need the person you love to be possessive about you yet need your space; you need that person to respect your thoughts and let you do things on your course yet you want that person to offer their unsolicited views, and I could go on and on about how this universal feeling called "LOVE" is so unfathomable. Perhaps, this is why, no matter how many movies are done around the central theme of love, new ones with fresh perspective like "Lover" still is celebrated by the audience.<br>
+                     <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Movie Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header"height="64">Review of the Tamil movie Por Thozhil directed by Vignesh Raja</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/1687491000649511b80d560" alt="Post 4">
+                <div class="post-text">
+                   Vignesh Raja's debut movie Por Thozhil revolves around the story where 2 cops are on a mission to hunt down a serial killer. This is a stereotypical theme, which Kollywood audience are used to from the days of Sigappu Rojakkal but the director has navigated through the plot with rich twists and tight screenplay, maintaining the suspense all through the movie...
+                    <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Movie Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header"height="64">Review of movie Archana 31 Not Out by Akhil Anil Kumar</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/167749710463fc93101d8c5" alt="Post 5">
+                <div class="post-text">
+                    'Woman+ Unmarried+ Approaching one's 30s' is a perfect combination that would invite unabated sympathies and advise from one's friends(married) and family. Archana 31 Not Out portrays the life of one such woman, Archana(played by Aishwarya Lekshmi), who struggles to find the right groom for her. And when she eventually thinks she has found one, a twist awaits her...<br>
+                    <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Movie Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header"height="103">Review of the book Sailing through a storm written by T N Hari</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/167670246763f07303cb305" alt="Post 6">
+                <div class="post-text">
+                   None likes facing crisis in life but we all know that it is inevitable though it's form and severity may vary. Some crisis could impact self while some like Covid 19 could impact people at large. Darwin's theory of evolution talks about survival of the fittest, which emphasizes on the adaptablity to the adverse situations as a quintessential quality to live to see another day. This theory is very much and all the more relevant in present scenario given the VUCA (volatile, uncertain, complex and ambiguous) nature of the world. But what are the essential qualities, you may wonder. Thanks to the authors T N Hari and Sanjay Swami.......<br>
+                    <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Book Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header"height="103">Review of the book Sailing through a storm written by T N Hari</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/167392318963c60a75e19f8" alt="Post 6">
+                <div class="post-text">
+                    Take any relationship- be it between a parent and one's kids, that with one's friends, or colleagues etc., Any contact between two humans has got lot of intricacies and nuances. But nothing can beat the complexity more than a relationship that blossoms between a man and a woman who intends to share their life with each other....<br>
+                    <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Book Reviews</a></div>
+        </div>
+        <div class="post-card">
+            <div class="post-header"height="64">Review of the book Sailing through a storm written by T N Hari</div>
+            <div class="post-body">
+                <img src="https://www.mindchirps.com/images/blog/images/16689287426379d4e6af198" alt="Post 6">
+                <div class="post-text">
+                   The movie's storyline is very straight forward: How travel can change one's outlook about life. Of late, in Kollywood cinema, this pattern can be seen where there is a depressed person(men, mostly) who would climb on their Royal Enfield bike and then set off to the Himalayan mountains; when they return, they become a refined soul. So, is this movie any different from the stereotypical portrayal?! Ah, you can't get to the verdict right in the first paragraph :D...<br>
+                    <a href="#" class="continue">...[Continue Reading...]</a>
+                </div>
+            </div>
+            <div class="post-footer"><a href="#" class="tag-btn">Book Reviews</a></div>
+        </div>
+  
+    <div class="pagination">
+      <a href="#">&lt;</a>
+      <a href="#" class="active">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&gt;</a>
+    </div>
+  </div>
+
+  <aside class="sidebar" aria-label="Sidebar">
+      <div class="widget" aria-labelledby="newsletter-heading">
+        <div class="widget-header" id="newsletter-heading">Newsletter</div>
+        <div class="widget-body">
+          <form class="newsletter" onsubmit="event.preventDefault(); alert('Subscribed with ' + (document.querySelector('.newsletter-input').value || 'no email')); return false;">
+            <input type="email" class="newsletter-input" placeholder="Email Address" aria-label="Email address">
+            <button class="sub-btn" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    <div class="widget">
+      <div class="widget-header">About Sammy's MindChirps</div>
+      <div class="widget-tool">
+        Hello! Welcome to Sammy's MindChirps. I'm glad you are here. To me, the word LIFE is an acronym of Laboratory with Infinite Freedom to Experiment. It's more like a kaleidoscope offering amazing learning opportunities as we grow and explore various facets of life. So this blog is a platform where I share anything that I find interesting (with my two cents, of course :D). I assure that you will have some new learning when you exit the blog. And do share your feeback on the blog or anything you want me to write about in this blog by dropping an email to mindchirps@gmail.com...
+      </div>
+    </div>
+    <div class="widget">
+  <div class="widget-header">Categories</div>
+  <div class="widget-body">
+
+    <details open>
+      <p><summary>Book Reviews <span class="count">18</span></summary></p>
+      <ul class="sub-cat">
+        <li>✔ Self Help <span class="count">4</span></li>
+        <li>✔ Psychology <span class="count">3</span></li>
+        <li>✔ Drama <span class="count">1</span></li>
+        <li>✔ Science <span class="count">0</span></li>
+        <li>✔ Non-fiction <span class="count">9</span></li>
+        <li>✔ Technology <span class="count">1</span></li>
+      </ul>
+    </details>
+
+    <p>▶ Movie Reviews <span class="count">18</span></p>
+    <p>▶ My Experience <span class="count">1</span></p>
+    <p>▶ Interesting Facts <span class="count">1</span></p>
+    <p>▶ TV Series Reviews <span class="count">1</span></p>
+    <p>▶ Book Excerpts <span class="count">3</span></p>
+  </div>
+</div>
+   <div class="widget">
+    <div class="widget-header">Tags</div>
+    <div class="widget-body tags-body">
+        <ul class="tags-list">
+            <li>Self-Help Book</li>
+            <li>Book Reviews</li>
+            <li>Crime</li>
+            <li>Romance</li>
+            <li>Web Designing</li>
+            <li>Legal</li>
+            <li>Animals</li>
+            <li>Drama</li>
+            <li>Thriller</li>
+            <li>Non-fiction</li>
+        </ul>
+    </div>
+</div>
+</div>
+</div>
+
+<footer>
+  <div class="social-icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-google-plus-g"></i>
+  </div>
+  <p>© All rights reserved by Sammy's MindChirps</p>
+  <p style="font-size: 11px;">Developed and Hosted by 8Queens</p>
+</footer>
+<div class="back-to-top">▲</div>
+</body>
+</html>
